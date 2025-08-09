@@ -1,0 +1,9 @@
+2025-07-26 13:53:46,364 - ingestion - WARNING - Redis connection failed: Error 111 connecting to localhost:6379. Connection refused.
+2025-07-26 13:53:46,379 - ingestion - WARNING - Database connection failed: No module named 'mysql'
+2025-07-26 13:53:46,396 - main_pipeline - INFO - ==================================================
+2025-07-26 13:53:46,396 - main_pipeline - INFO - Starting Job Classification Pipeline
+2025-07-26 13:53:46,396 - main_pipeline - INFO - ==================================================
+2025-07-26 13:53:46,396 - main_pipeline - INFO - Step 1: Data Ingestion
+2025-07-26 13:53:46,396 - ingestion - INFO - Loading data from /home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv
+2025-07-26 13:53:46,397 - ingestion - ERROR - Error loading data: [Errno 2] No such file or directory: '/home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv'
+2025-07-26 13:53:46,397 - main_pipeline - ERROR - Pipeline failed: [Errno 2] No such file or directory: '/home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv'
