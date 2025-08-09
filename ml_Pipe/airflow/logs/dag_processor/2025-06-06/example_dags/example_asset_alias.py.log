@@ -1,0 +1,4 @@
+{"timestamp":"2025-06-06T07:43:09.076984","level":"info","event":"Filling up the DagBag from /home/nirnaya/Desktop/ml_Pipe/.venv/lib/python3.12/site-packages/airflow/example_dags/example_asset_alias.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-06-06T07:43:39.621558","level":"info","event":"Filling up the DagBag from /home/nirnaya/Desktop/ml_Pipe/.venv/lib/python3.12/site-packages/airflow/example_dags/example_asset_alias.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-06-06T07:44:09.782454","level":"info","event":"Filling up the DagBag from /home/nirnaya/Desktop/ml_Pipe/.venv/lib/python3.12/site-packages/airflow/example_dags/example_asset_alias.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-06-06T07:44:40.545070","level":"info","event":"Filling up the DagBag from /home/nirnaya/Desktop/ml_Pipe/.venv/lib/python3.12/site-packages/airflow/example_dags/example_asset_alias.py","logger":"airflow.models.dagbag.DagBag"}

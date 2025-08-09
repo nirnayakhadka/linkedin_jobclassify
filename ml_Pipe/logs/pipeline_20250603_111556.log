@@ -1,0 +1,8 @@
+2025-06-03 11:15:56,539 - ingestion - INFO - Redis connection established
+2025-06-03 11:15:56,590 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-06-03 11:15:56,590 - mysql.connector - INFO - plugin_name: mysql_native_password
+2025-06-03 11:15:56,591 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-06-03 11:15:56,592 - ingestion - WARNING - Database connection failed: (mysql.connector.errors.ProgrammingError) 1045 (28000): Access denied for user 'root'@'localhost' (using password: NO)
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-06-03 11:15:56,708 - preprocessing - INFO - Preprocessors loaded and validated successfully.
+2025-06-03 11:15:56,712 - model - INFO - Model loaded from /home/nirnaya/Desktop/ml_Pipe/models/best_model.pkl

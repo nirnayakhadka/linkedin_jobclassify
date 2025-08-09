@@ -1,0 +1,27 @@
+2025-06-03 11:11:48,762 - ingestion - INFO - Redis connection established
+2025-06-03 11:11:48,828 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-06-03 11:11:48,828 - mysql.connector - INFO - plugin_name: mysql_native_password
+2025-06-03 11:11:48,829 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-06-03 11:11:48,833 - ingestion - WARNING - Database connection failed: (mysql.connector.errors.ProgrammingError) 1045 (28000): Access denied for user 'root'@'localhost' (using password: NO)
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-06-03 11:11:48,872 - main_pipeline - INFO - ==================================================
+2025-06-03 11:11:48,872 - main_pipeline - INFO - Starting Job Classification Pipeline
+2025-06-03 11:11:48,873 - main_pipeline - INFO - ==================================================
+2025-06-03 11:11:48,873 - main_pipeline - INFO - Step 1: Data Ingestion
+2025-06-03 11:11:48,873 - ingestion - INFO - Loading data from /home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv
+2025-06-03 11:11:49,623 - ingestion - INFO - Loading data from Redis cache
+2025-06-03 11:11:50,311 - ingestion - WARNING - Database not available, skipping save
+2025-06-03 11:11:50,311 - main_pipeline - INFO - Step 2: Data Preprocessing
+2025-06-03 11:11:50,311 - preprocessing - INFO - Starting advanced data preprocessing
+2025-06-03 11:14:24,127 - preprocessing - INFO - Classes before filtering: 21805
+2025-06-03 11:14:24,127 - preprocessing - INFO - Classes after filtering: 162
+2025-06-03 11:14:29,940 - preprocessing - INFO - Train size: 2973, Test size: 744, Features: 5000
+2025-06-03 11:14:29,970 - preprocessing - INFO - New preprocessors saved and validated successfully.
+2025-06-03 11:14:29,970 - main_pipeline - INFO - Step 3: Model Training
+2025-06-03 11:14:29,970 - model - INFO - Training logistic_regression
+2025-06-03 11:14:48,471 - model - INFO - logistic_regression - Accuracy: 0.5000
+2025-06-03 11:14:48,477 - main_pipeline - INFO - Step 4: Saving Model
+2025-06-03 11:14:48,507 - model - INFO - Model saved to /home/nirnaya/Desktop/ml_Pipe/models/best_model.pkl
+2025-06-03 11:14:48,507 - main_pipeline - INFO - ==================================================
+2025-06-03 11:14:48,507 - main_pipeline - INFO - Pipeline completed successfully!
+2025-06-03 11:14:48,507 - main_pipeline - INFO - ==================================================

@@ -1,0 +1,31 @@
+2025-06-04 17:35:36,875 - ingestion - INFO - Redis connection established
+2025-06-04 17:35:36,999 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-06-04 17:35:37,000 - mysql.connector - INFO - plugin_name: mysql_native_password
+2025-06-04 17:35:37,001 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-06-04 17:35:37,003 - ingestion - WARNING - Database connection failed: (mysql.connector.errors.ProgrammingError) 1045 (28000): Access denied for user 'root'@'localhost' (using password: NO)
+(Background on this error at: https://sqlalche.me/e/14/f405)
+2025-06-04 17:35:37,032 - main_pipeline - INFO - ==================================================
+2025-06-04 17:35:37,032 - main_pipeline - INFO - Starting Job Classification Pipeline
+2025-06-04 17:35:37,033 - main_pipeline - INFO - ==================================================
+2025-06-04 17:35:37,033 - main_pipeline - INFO - Step 1: Data Ingestion
+2025-06-04 17:35:37,033 - ingestion - INFO - Loading data from /home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv
+2025-06-04 17:35:38,845 - ingestion - INFO - Loaded 33246 records from /home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv
+2025-06-04 17:35:39,858 - ingestion - INFO - Data cached in Redis
+2025-06-04 17:35:39,858 - ingestion - WARNING - Database not available, skipping save
+2025-06-04 17:35:39,858 - main_pipeline - INFO - Step 2: Data Preprocessing
+2025-06-04 17:35:39,858 - preprocessing - INFO - Starting advanced data preprocessing
+2025-06-04 17:37:50,804 - preprocessing - INFO - Classes before filtering: 21805
+2025-06-04 17:37:50,804 - preprocessing - INFO - Classes after filtering: 162
+2025-06-04 17:37:54,760 - preprocessing - INFO - Train size: 2973, Test size: 744, Features: 5000
+2025-06-04 17:37:54,765 - preprocessing - INFO - Existing vectorizer backed up to vectorizer_backup_20250604_173754.pkl
+2025-06-04 17:37:54,766 - preprocessing - INFO - Existing encoder backed up to label_encoder_backup_20250604_173754.pkl
+2025-06-04 17:37:54,791 - preprocessing - INFO - New preprocessors saved and validated successfully.
+2025-06-04 17:37:54,791 - main_pipeline - INFO - Step 3: Model Training
+2025-06-04 17:37:54,791 - model - INFO - Training multiple models for comparison
+2025-06-04 17:37:54,791 - model - INFO - Training logistic_regression
+2025-06-04 17:38:09,515 - model - INFO - logistic_regression - Accuracy: 0.5000
+2025-06-04 17:38:09,517 - model - INFO - Training random_forest
+2025-06-04 17:38:31,113 - model - INFO - random_forest - Accuracy: 0.5672
+2025-06-04 17:38:31,119 - model - INFO - Training naive_bayes
+2025-06-04 17:38:36,440 - model - INFO - naive_bayes - Accuracy: 0.2030
+2025-06-04 17:38:36,442 - model - INFO - Training svm

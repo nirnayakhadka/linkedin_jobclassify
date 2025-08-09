@@ -1,0 +1,12 @@
+2025-06-02 17:07:28,128 - ingestion - INFO - Redis connection established
+2025-06-02 17:07:28,198 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-06-02 17:07:28,199 - mysql.connector - INFO - plugin_name: mysql_native_password
+2025-06-02 17:07:28,199 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2025-06-02 17:07:28,201 - ingestion - WARNING - Database connection failed: (mysql.connector.errors.ProgrammingError) 1045 (28000): Access denied for user 'root'@'localhost' (using password: NO)
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-06-02 17:07:28,214 - main_pipeline - INFO - ==================================================
+2025-06-02 17:07:28,214 - main_pipeline - INFO - Dataset Analysis
+2025-06-02 17:07:28,214 - main_pipeline - INFO - ==================================================
+2025-06-02 17:07:28,214 - ingestion - INFO - Loading data from /home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv
+2025-06-02 17:07:30,281 - ingestion - INFO - Loaded 33246 records from /home/nirnaya/Desktop/ml_Pipe/data/LinkedInJobs_MLDataset.csv
+2025-06-02 17:07:31,528 - ingestion - INFO - Data cached in Redis
